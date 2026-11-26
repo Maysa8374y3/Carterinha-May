@@ -5,11 +5,11 @@ plugins {
 }
 
 android {
-    namespace = "com.gustavoarana.carteirinhadigital2devest"
+    namespace = "com.maysasantos.carterinhadigital"
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "com.gustavoarana.carteirinhadigital2devest"
+        applicationId = "com.maysasantos.carterinhadigital"
         minSdk = 24
         targetSdk = 36
         versionCode = 1
